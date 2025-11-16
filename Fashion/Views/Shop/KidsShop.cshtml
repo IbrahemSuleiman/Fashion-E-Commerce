@@ -1,0 +1,63 @@
+﻿@model PagedList.IPagedList<Fashion.Models.Post>
+@using PagedList.Mvc;
+@using Microsoft.AspNet.Identity;
+@using Fashion.Models;
+@{
+    ViewBag.Title = "FemaleShop";
+}
+<link href="~/Content/PagedList.css" rel="stylesheet" />
+@{ 
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    var user = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+}
+@*-------------------------------------------------------------*@
+<!-- Product Section Begin -->
+<section class="product spad">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <ul class="filter__controls">
+                    <li class="active" data-filter=".New">New Arrivals</li>
+                    <li data-filter=".Best">Best Sellers</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="row product__filter row">
+            @foreach (var item in Model)
+            {
+
+                <div class="col-lg-3 col-md-6 col-sm-6 col-md-6 col-sm-6 mix @item.Label">
+                    <div class="product__item">
+                        @{
+                            var x = @item.imagePath.TrimStart();
+                            x = x.TrimEnd();
+                        }
+                        <div class="product__item__pic set-bg" data-setbg="../Uploads/Posts/@x" style="resize:both">
+                            <span class="label">@item.Label</span>
+                            <ul class="product__hover">
+                                <li><a href="#"><img src="/style/img/icon/heart.png" alt=""><span>like</span></a></li>
+                                <li><a href="#"><img src="/style/img/icon/compare.png" alt=""> <span>Compare</span></a></li>
+                                <li><a href="#"><img src="/style/img/icon/search.png" alt=""><span>search</span></a></li>
+                            </ul>
+                        </div>
+                        <div class="product__item__text">
+                            <h6>@item.Title</h6>
+                            <h6>By: @item.Owner</h6>
+                            <a href='@Url.Action("Add_To_Cart", "Carts", new { postid = item.id })' class="add-cart">+ Add To Cart</a>
+                            <h5>@item.Price SP</h5>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+        <br />
+        Page  @(Model.PageCount < Model.PageNumber ? 0 : Model.PageNumber) / @Model.PageCount
+        @Html.PagedListPager(Model, Page_No => Url.Action("MyPosts",
+        new { Page_No, Sorting_Order = ViewBag.CurrentSortOrder, Filter_Value = ViewBag.FilterValue }))
+    </div>
+</section>
+@*-------------------------------------------------------------*@
+
+

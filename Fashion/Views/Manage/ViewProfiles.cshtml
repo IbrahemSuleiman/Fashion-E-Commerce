@@ -1,0 +1,64 @@
+﻿@model IEnumerable<Fashion.Models.Visitor>
+
+@{
+    ViewBag.Title = "View Profiles";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+
+<div class="content-wrapper">
+    <h2>Clients List</h2>
+    <table class="table">
+        <tr>
+            <th>
+                @Html.DisplayNameFor(model => model.firstName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.lastName)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.NationalId)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.phoneNumber )
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.DOB)
+            </th>
+            <th>
+                @Html.DisplayNameFor(model => model.address)
+            </th>
+   
+            <th></th>
+        </tr>
+
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>
+                    @Html.DisplayFor(model => item.firstName)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.lastName)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.NationalId)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.phoneNumber)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.DOB)
+                </td>
+                <td>
+                    @Html.DisplayFor(model => item.address)
+                </td>
+
+                <td>
+                        @Html.ActionLink("Delete", "Delete", new { id = item.id })
+                </td>
+            </tr>
+        }
+
+    </table>
+</div>

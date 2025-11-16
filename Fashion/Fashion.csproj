@@ -1,0 +1,794 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props" Condition="Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" />
+  <Import Project="..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props" Condition="Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{77BE7C5E-1DB8-42A5-89DE-9F2F9C21D513}</ProjectGuid>
+    <ProjectTypeGuids>{349c5851-65df-11da-9384-00065b846f21};{fae04ec0-301f-11d3-bf4b-00c04f79efbc}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Fashion</RootNamespace>
+    <AssemblyName>Fashion</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <MvcBuildViews>false</MvcBuildViews>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressSSLPort />
+    <IISExpressAnonymousAuthentication />
+    <IISExpressWindowsAuthentication />
+    <IISExpressUseClassicPipelineMode />
+    <UseGlobalApplicationHostFile />
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <Use64BitIISExpress />
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.AI.Agent.Intercept, Version=1.2.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Agent.Intercept.1.2.1\lib\net45\Microsoft.AI.Agent.Intercept.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.DependencyCollector, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.DependencyCollector.2.0.0\lib\net45\Microsoft.AI.DependencyCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.PerfCounterCollector, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.PerfCounterCollector.2.0.0\lib\net45\Microsoft.AI.PerfCounterCollector.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.ServerTelemetryChannel, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.TelemetryChannel.2.0.0\lib\net45\Microsoft.AI.ServerTelemetryChannel.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.Web, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.Web.2.0.0\lib\net45\Microsoft.AI.Web.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.AI.WindowsServer, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.WindowsServer.2.0.0\lib\net45\Microsoft.AI.WindowsServer.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.ApplicationInsights, Version=2.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.ApplicationInsights.2.0.0\lib\net45\Microsoft.ApplicationInsights.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CodeDom.Providers.DotNetCompilerPlatform, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\lib\net45\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="PagedList, Version=1.17.0.0, Culture=neutral, PublicKeyToken=abbb863e9397c5e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\PagedList.1.17.0.0\lib\net40\PagedList.dll</HintPath>
+    </Reference>
+    <Reference Include="PagedList.Mvc, Version=4.5.0.0, Culture=neutral, PublicKeyToken=abbb863e9397c5e1, processorArchitecture=MSIL">
+      <HintPath>..\packages\PagedList.Mvc.4.5.0.0\lib\net40\PagedList.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.DynamicData" />
+    <Reference Include="System.Web.Entity" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Web.Extensions" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Abstractions" />
+    <Reference Include="System.Web.Routing" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.EnterpriseServices" />
+    <Reference Include="Microsoft.Web.Infrastructure, Version=1.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.Web.Infrastructure.1.0.0.0\lib\net40\Microsoft.Web.Infrastructure.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http">
+    </Reference>
+    <Reference Include="System.Net.Http.WebRequest">
+    </Reference>
+    <Reference Include="System.Web.Helpers, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.Helpers.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Mvc, Version=5.2.3.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Mvc.5.2.3\lib\net45\System.Web.Mvc.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Optimization">
+      <HintPath>..\packages\Microsoft.AspNet.Web.Optimization.1.1.3\lib\net40\System.Web.Optimization.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.Razor.3.2.3\lib\net45\System.Web.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Deployment, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Deployment.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web.WebPages.Razor, Version=3.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <Private>True</Private>
+      <HintPath>..\packages\Microsoft.AspNet.WebPages.3.2.3\lib\net45\System.Web.WebPages.Razor.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="WebGrease">
+      <Private>True</Private>
+      <HintPath>..\packages\WebGrease.1.5.2\lib\WebGrease.dll</HintPath>
+    </Reference>
+    <Reference Include="Antlr3.Runtime">
+      <Private>True</Private>
+      <HintPath>..\packages\Antlr.3.4.1.9004\lib\Antlr3.Runtime.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\packages\Newtonsoft.Json.6.0.4\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer">
+      <HintPath>..\packages\EntityFramework.6.1.3\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Core">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Core.2.2.1\lib\net45\Microsoft.AspNet.Identity.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.Owin">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.Owin.2.2.1\lib\net45\Microsoft.AspNet.Identity.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.AspNet.Identity.EntityFramework">
+      <HintPath>..\packages\Microsoft.AspNet.Identity.EntityFramework.2.2.1\lib\net45\Microsoft.AspNet.Identity.EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="Owin">
+      <HintPath>..\packages\Owin.1.0\lib\net40\Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin">
+      <HintPath>..\packages\Microsoft.Owin.3.0.1\lib\net45\Microsoft.Owin.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Host.SystemWeb">
+      <HintPath>..\packages\Microsoft.Owin.Host.SystemWeb.3.0.1\lib\net45\Microsoft.Owin.Host.SystemWeb.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security">
+      <HintPath>..\packages\Microsoft.Owin.Security.3.0.1\lib\net45\Microsoft.Owin.Security.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Facebook">
+      <HintPath>..\packages\Microsoft.Owin.Security.Facebook.3.0.1\lib\net45\Microsoft.Owin.Security.Facebook.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Cookies">
+      <HintPath>..\packages\Microsoft.Owin.Security.Cookies.3.0.1\lib\net45\Microsoft.Owin.Security.Cookies.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.OAuth">
+      <HintPath>..\packages\Microsoft.Owin.Security.OAuth.3.0.1\lib\net45\Microsoft.Owin.Security.OAuth.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Google">
+      <HintPath>..\packages\Microsoft.Owin.Security.Google.3.0.1\lib\net45\Microsoft.Owin.Security.Google.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.Twitter">
+      <HintPath>..\packages\Microsoft.Owin.Security.Twitter.3.0.1\lib\net45\Microsoft.Owin.Security.Twitter.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Owin.Security.MicrosoftAccount">
+      <HintPath>..\packages\Microsoft.Owin.Security.MicrosoftAccount.3.0.1\lib\net45\Microsoft.Owin.Security.MicrosoftAccount.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="App_Start\BundleConfig.cs" />
+    <Compile Include="App_Start\FilterConfig.cs" />
+    <Compile Include="App_Start\IdentityConfig.cs" />
+    <Compile Include="App_Start\RouteConfig.cs" />
+    <Compile Include="App_Start\Startup.Auth.cs" />
+    <Compile Include="Controllers\AccountController.cs" />
+    <Compile Include="Controllers\CartsController.cs" />
+    <Compile Include="Controllers\CompaniesController.cs" />
+    <Compile Include="Controllers\FashionestsController.cs" />
+    <Compile Include="Controllers\HomeController.cs" />
+    <Compile Include="Controllers\MailBoxesController.cs" />
+    <Compile Include="Controllers\ManageController.cs" />
+    <Compile Include="Controllers\PaymentCardsController.cs" />
+    <Compile Include="Controllers\PostsController.cs" />
+    <Compile Include="Controllers\RolesController.cs" />
+    <Compile Include="Controllers\SalesmenController.cs" />
+    <Compile Include="Controllers\SearchsController.cs" />
+    <Compile Include="Controllers\ShopController.cs" />
+    <Compile Include="Controllers\TailorsController.cs" />
+    <Compile Include="Controllers\TransactionsController.cs" />
+    <Compile Include="Global.asax.cs">
+      <DependentUpon>Global.asax</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302051143491_RolesVeiwModel.cs" />
+    <Compile Include="Migrations\202302051143491_RolesVeiwModel.Designer.cs">
+      <DependentUpon>202302051143491_RolesVeiwModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302051152595_RolesModel.cs" />
+    <Compile Include="Migrations\202302051152595_RolesModel.Designer.cs">
+      <DependentUpon>202302051152595_RolesModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302070801332_VisitorModel.cs" />
+    <Compile Include="Migrations\202302070801332_VisitorModel.Designer.cs">
+      <DependentUpon>202302070801332_VisitorModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302071407114_CompanyModel.cs" />
+    <Compile Include="Migrations\202302071407114_CompanyModel.Designer.cs">
+      <DependentUpon>202302071407114_CompanyModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302071413069_CompanyModel1.cs" />
+    <Compile Include="Migrations\202302071413069_CompanyModel1.Designer.cs">
+      <DependentUpon>202302071413069_CompanyModel1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302071811574_FashionestModel.cs" />
+    <Compile Include="Migrations\202302071811574_FashionestModel.Designer.cs">
+      <DependentUpon>202302071811574_FashionestModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302071817536_RefactorFashionest.cs" />
+    <Compile Include="Migrations\202302071817536_RefactorFashionest.Designer.cs">
+      <DependentUpon>202302071817536_RefactorFashionest.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302080856471_RefactorFashionest1.cs" />
+    <Compile Include="Migrations\202302080856471_RefactorFashionest1.Designer.cs">
+      <DependentUpon>202302080856471_RefactorFashionest1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302081503569_TailorModel.cs" />
+    <Compile Include="Migrations\202302081503569_TailorModel.Designer.cs">
+      <DependentUpon>202302081503569_TailorModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302081510187_RefactorTailorModel.cs" />
+    <Compile Include="Migrations\202302081510187_RefactorTailorModel.Designer.cs">
+      <DependentUpon>202302081510187_RefactorTailorModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302082119170_SalesmanModel.cs" />
+    <Compile Include="Migrations\202302082119170_SalesmanModel.Designer.cs">
+      <DependentUpon>202302082119170_SalesmanModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202302181716030_Mailbox.cs" />
+    <Compile Include="Migrations\202302181716030_Mailbox.Designer.cs">
+      <DependentUpon>202302181716030_Mailbox.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011050028_addPaymentCardtoModels.cs" />
+    <Compile Include="Migrations\202303011050028_addPaymentCardtoModels.Designer.cs">
+      <DependentUpon>202303011050028_addPaymentCardtoModels.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011051560_addPaymentCardtoModels1.cs" />
+    <Compile Include="Migrations\202303011051560_addPaymentCardtoModels1.Designer.cs">
+      <DependentUpon>202303011051560_addPaymentCardtoModels1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011125203_PaymentCardModel.cs" />
+    <Compile Include="Migrations\202303011125203_PaymentCardModel.Designer.cs">
+      <DependentUpon>202303011125203_PaymentCardModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011131451_EditPaymentCardModel.cs" />
+    <Compile Include="Migrations\202303011131451_EditPaymentCardModel.Designer.cs">
+      <DependentUpon>202303011131451_EditPaymentCardModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011137431_TransactionModel.cs" />
+    <Compile Include="Migrations\202303011137431_TransactionModel.Designer.cs">
+      <DependentUpon>202303011137431_TransactionModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011153120_TransactionModel1.cs" />
+    <Compile Include="Migrations\202303011153120_TransactionModel1.Designer.cs">
+      <DependentUpon>202303011153120_TransactionModel1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303011155020_TransactionPaymentCard.cs" />
+    <Compile Include="Migrations\202303011155020_TransactionPaymentCard.Designer.cs">
+      <DependentUpon>202303011155020_TransactionPaymentCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303021901506_PostModel.cs" />
+    <Compile Include="Migrations\202303021901506_PostModel.Designer.cs">
+      <DependentUpon>202303021901506_PostModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303021907079_EditPostModel.cs" />
+    <Compile Include="Migrations\202303021907079_EditPostModel.Designer.cs">
+      <DependentUpon>202303021907079_EditPostModel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202303311909536_ShopDesignPost.cs" />
+    <Compile Include="Migrations\202303311909536_ShopDesignPost.Designer.cs">
+      <DependentUpon>202303311909536_ShopDesignPost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304031206498_AddLabletoPost.cs" />
+    <Compile Include="Migrations\202304031206498_AddLabletoPost.Designer.cs">
+      <DependentUpon>202304031206498_AddLabletoPost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304032042114_addOwnertoPost.cs" />
+    <Compile Include="Migrations\202304032042114_addOwnertoPost.Designer.cs">
+      <DependentUpon>202304032042114_addOwnertoPost.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041425196_editpaymentcardbalance.cs" />
+    <Compile Include="Migrations\202304041425196_editpaymentcardbalance.Designer.cs">
+      <DependentUpon>202304041425196_editpaymentcardbalance.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041428435_editpaymentcardbalance1.cs" />
+    <Compile Include="Migrations\202304041428435_editpaymentcardbalance1.Designer.cs">
+      <DependentUpon>202304041428435_editpaymentcardbalance1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041433106_editpaymentcardbalance2.cs" />
+    <Compile Include="Migrations\202304041433106_editpaymentcardbalance2.Designer.cs">
+      <DependentUpon>202304041433106_editpaymentcardbalance2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041505516_cartmodel.cs" />
+    <Compile Include="Migrations\202304041505516_cartmodel.Designer.cs">
+      <DependentUpon>202304041505516_cartmodel.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041508030_cartmodel1.cs" />
+    <Compile Include="Migrations\202304041508030_cartmodel1.Designer.cs">
+      <DependentUpon>202304041508030_cartmodel1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\202304041510382_cartmodel2.cs" />
+    <Compile Include="Migrations\202304041510382_cartmodel2.Designer.cs">
+      <DependentUpon>202304041510382_cartmodel2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Migrations\Configuration.cs" />
+    <Compile Include="Models\AccountViewModels.cs" />
+    <Compile Include="Models\Cart.cs" />
+    <Compile Include="Models\Company.cs" />
+    <Compile Include="Models\Fashionest.cs" />
+    <Compile Include="Models\IdentityModels.cs" />
+    <Compile Include="Models\MailBox.cs" />
+    <Compile Include="Models\ManageViewModels.cs" />
+    <Compile Include="Models\PaymentCard.cs" />
+    <Compile Include="Models\Person.cs" />
+    <Compile Include="Models\Post.cs" />
+    <Compile Include="Models\Salesman.cs" />
+    <Compile Include="Models\Tailor.cs" />
+    <Compile Include="Models\Transaction.cs" />
+    <Compile Include="Models\Visitor.cs" />
+    <Compile Include="Models\RoleViewModel.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Startup.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Content\bootstrap.css" />
+    <Content Include="Content\bootstrap.min.css" />
+    <Content Include="Content\PagedList.css" />
+    <Content Include="style\css\bootstrap.min.css" />
+    <Content Include="style\css\elegant-icons.css" />
+    <Content Include="style\css\Glyphs_bootstrap.min.css" />
+    <Content Include="style\css\magnific-popup.css" />
+    <Content Include="style\css\nice-select.css" />
+    <Content Include="style\css\owl.carousel.min.css" />
+    <Content Include="style\css\slicknav.min.css" />
+    <Content Include="style\css\style.css" />
+    <Content Include="favicon.ico" />
+    <Content Include="Global.asax" />
+    <Content Include="Content\Site.css" />
+    <Content Include="style\Extra\animate\animate.css" />
+    <Content Include="style\Extra\animsition\css\animsition.css" />
+    <Content Include="style\Extra\animsition\css\animsition.min.css" />
+    <Content Include="style\Extra\animsition\js\animsition.js" />
+    <Content Include="style\Extra\animsition\js\animsition.min.js" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-grid.css" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-grid.min.css" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-reboot.css" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-reboot.min.css" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap.css" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap.min.css" />
+    <Content Include="style\Extra\bootstrap\js\bootstrap.js" />
+    <Content Include="style\Extra\bootstrap\js\bootstrap.min.js" />
+    <Content Include="style\Extra\bootstrap\js\popper.js" />
+    <Content Include="style\Extra\bootstrap\js\popper.min.js" />
+    <Content Include="style\Extra\bootstrap\js\tooltip.js" />
+    <Content Include="style\Extra\countdowntime\countdowntime.js" />
+    <Content Include="style\Extra\css-hamburgers\hamburgers.css" />
+    <Content Include="style\Extra\css-hamburgers\hamburgers.min.css" />
+    <Content Include="style\Extra\css\main.css" />
+    <Content Include="style\Extra\css\util.css" />
+    <Content Include="style\Extra\daterangepicker\daterangepicker.css" />
+    <Content Include="style\Extra\daterangepicker\daterangepicker.js" />
+    <Content Include="style\Extra\daterangepicker\moment.js" />
+    <Content Include="style\Extra\daterangepicker\moment.min.js" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\css\font-awesome.css" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\css\font-awesome.min.css" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.svg" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\HELP-US-OUT.txt" />
+    <Content Include="style\Extra\fonts\iconic\css\material-design-iconic-font.css" />
+    <Content Include="style\Extra\fonts\iconic\css\material-design-iconic-font.min.css" />
+    <Content Include="style\Extra\fonts\iconic\fonts\Material-Design-Iconic-Font.svg" />
+    <Content Include="style\Extra\jquery\jquery-3.2.1.min.js" />
+    <Content Include="style\Extra\js\main.js" />
+    <Content Include="style\Extra\perfect-scrollbar\perfect-scrollbar.css" />
+    <Content Include="style\Extra\perfect-scrollbar\perfect-scrollbar.min.js" />
+    <Content Include="style\Extra\select2\select2.css" />
+    <Content Include="style\Extra\select2\select2.js" />
+    <Content Include="style\Extra\select2\select2.min.css" />
+    <Content Include="style\Extra\select2\select2.min.js" />
+    <Content Include="Content\font-awesome.min.css" />
+    <Content Include="style\fonts\ElegantIcons.svg" />
+    <Content Include="style\fonts\fontawesome-webfont.svg" />
+    <Content Include="style\fonts\glyphicons-halflings-regular.svg" />
+    <Content Include="style\img\Fashion LOGO.png" />
+    <Content Include="style\img\favicon.ico" />
+    <Content Include="style\img\hero\Babies.png" />
+    <Content Include="style\img\hero\Female.png" />
+    <Content Include="style\img\icon\calendar.png" />
+    <Content Include="style\img\icon\cart.png" />
+    <Content Include="style\img\icon\compare.png" />
+    <Content Include="style\img\icon\heart.png" />
+    <Content Include="style\img\icon\search.png" />
+    <Content Include="style\img\hero\Kids.png" />
+    <Content Include="style\img\hero\Male.png" />
+    <Content Include="style\img\payment.png" />
+    <Content Include="style\img\product\product-1.jpg" />
+    <Content Include="style\img\product\product-10.jpg" />
+    <Content Include="style\img\product\product-11.jpg" />
+    <Content Include="style\img\product\product-12.jpg" />
+    <Content Include="style\img\product\product-13.jpg" />
+    <Content Include="style\img\product\product-14.jpg" />
+    <Content Include="style\img\product\product-2.jpg" />
+    <Content Include="style\img\product\product-3.jpg" />
+    <Content Include="style\img\product\product-4.jpg" />
+    <Content Include="style\img\product\product-5.jpg" />
+    <Content Include="style\img\product\product-6.jpg" />
+    <Content Include="style\img\product\product-7.jpg" />
+    <Content Include="style\img\product\product-8.jpg" />
+    <Content Include="style\img\product\product-9.jpg" />
+    <Content Include="style\js\bootstrap.min.js" />
+    <Content Include="style\js\jquery-3.3.1.min.js" />
+    <Content Include="style\js\jquery.countdown.min.js" />
+    <Content Include="style\js\jquery.magnific-popup.min.js" />
+    <Content Include="style\js\jquery.nice-select.min.js" />
+    <Content Include="style\js\jquery.nicescroll.min.js" />
+    <Content Include="style\js\jquery.slicknav.js" />
+    <Content Include="style\js\main.js" />
+    <Content Include="style\js\mixitup.min.js" />
+    <Content Include="style\js\owl.carousel.min.js" />
+    <Content Include="Scripts\ai.0.22.9-build00167.js" />
+    <Content Include="Scripts\ai.0.22.9-build00167.min.js" />
+    <Content Include="Scripts\bootstrap.js" />
+    <Content Include="Scripts\bootstrap.min.js" />
+    <Content Include="ApplicationInsights.config">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="style\css\style.css.map" />
+    <None Include="Scripts\jquery-1.10.2.intellisense.js" />
+    <Content Include="Scripts\jquery-1.10.2.js" />
+    <Content Include="Scripts\jquery-1.10.2.min.js" />
+    <None Include="Scripts\jquery.validate-vsdoc.js" />
+    <Content Include="Scripts\jquery.validate.js" />
+    <Content Include="Scripts\jquery.validate.min.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.js" />
+    <Content Include="Scripts\jquery.validate.unobtrusive.min.js" />
+    <Content Include="Scripts\modernizr-2.6.2.js" />
+    <Content Include="Scripts\respond.js" />
+    <Content Include="Scripts\respond.min.js" />
+    <Content Include="Scripts\_references.js" />
+    <Content Include="Uploads\Accounts\CompanyLogo.jpg" />
+    <Content Include="Uploads\Accounts\FashionestLogo.png" />
+    <Content Include="Uploads\Accounts\SalesmanLogo.jpg" />
+    <Content Include="Uploads\Accounts\TailorLogo.jpg" />
+    <Content Include="Uploads\Accounts\UserLogo.png" />
+    <Content Include="Web.config" />
+    <Content Include="Web.Debug.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Web.Release.config">
+      <DependentUpon>Web.config</DependentUpon>
+    </Content>
+    <Content Include="Views\Web.config" />
+    <Content Include="Views\_ViewStart.cshtml" />
+    <Content Include="Views\Shared\Error.cshtml" />
+    <Content Include="Views\Shared\_Layout.cshtml" />
+    <Content Include="Views\Home\About.cshtml" />
+    <Content Include="Views\Home\Contacts.cshtml" />
+    <Content Include="Views\Home\Index.cshtml" />
+    <Content Include="Views\Account\_ExternalLoginsListPartial.cshtml" />
+    <Content Include="Views\Account\ConfirmEmail.cshtml" />
+    <Content Include="Views\Account\ExternalLoginConfirmation.cshtml" />
+    <Content Include="Views\Account\ExternalLoginFailure.cshtml" />
+    <Content Include="Views\Account\ForgotPassword.cshtml" />
+    <Content Include="Views\Account\ForgotPasswordConfirmation.cshtml" />
+    <Content Include="Views\Account\Login.cshtml" />
+    <Content Include="Views\Account\Register.cshtml" />
+    <Content Include="Views\Account\ResetPassword.cshtml" />
+    <Content Include="Views\Account\ResetPasswordConfirmation.cshtml" />
+    <Content Include="Views\Account\SendCode.cshtml" />
+    <Content Include="Views\Account\VerifyCode.cshtml" />
+    <Content Include="Views\Manage\AddPhoneNumber.cshtml" />
+    <Content Include="Views\Manage\ChangePassword.cshtml" />
+    <Content Include="Views\Manage\Index.cshtml" />
+    <Content Include="Views\Manage\ManageLogins.cshtml" />
+    <Content Include="Views\Manage\SetPassword.cshtml" />
+    <Content Include="Views\Manage\VerifyPhoneNumber.cshtml" />
+    <Content Include="Views\Shared\Lockout.cshtml" />
+    <Content Include="Views\Shared\_LoginPartial.cshtml" />
+    <Content Include="Views\Roles\Create.cshtml" />
+    <Content Include="Views\Roles\Delete.cshtml" />
+    <Content Include="Views\Roles\Details.cshtml" />
+    <Content Include="Views\Roles\Edit.cshtml" />
+    <Content Include="Views\Roles\Index.cshtml" />
+    <Content Include="Views\Manage\EditClientProfile.cshtml" />
+    <Content Include="Views\Manage\ViewProfiles.cshtml" />
+    <Content Include="Views\Manage\ViewClientProfile.cshtml" />
+    <Content Include="Views\Companies\Create.cshtml" />
+    <Content Include="Views\Companies\Delete.cshtml" />
+    <Content Include="Views\Companies\Details.cshtml" />
+    <Content Include="Views\Companies\Edit.cshtml" />
+    <Content Include="Views\Companies\Index.cshtml" />
+    <Content Include="Views\Fashionests\Create.cshtml" />
+    <Content Include="Views\Fashionests\Delete.cshtml" />
+    <Content Include="Views\Fashionests\Details.cshtml" />
+    <Content Include="Views\Fashionests\Edit.cshtml" />
+    <Content Include="Views\Fashionests\Index.cshtml" />
+    <Content Include="Views\Tailors\Create.cshtml" />
+    <Content Include="Views\Tailors\Delete.cshtml" />
+    <Content Include="Views\Tailors\Details.cshtml" />
+    <Content Include="Views\Tailors\Edit.cshtml" />
+    <Content Include="Views\Tailors\Index.cshtml" />
+    <Content Include="Views\Salesmen\Create.cshtml" />
+    <Content Include="Views\Salesmen\Delete.cshtml" />
+    <Content Include="Views\Salesmen\Details.cshtml" />
+    <Content Include="Views\Salesmen\Edit.cshtml" />
+    <Content Include="Views\Salesmen\Index.cshtml" />
+    <Content Include="Views\MailBoxes\Create.cshtml" />
+    <Content Include="Views\MailBoxes\Delete.cshtml" />
+    <Content Include="Views\MailBoxes\Details.cshtml" />
+    <Content Include="Views\MailBoxes\Edit.cshtml" />
+    <Content Include="Views\MailBoxes\Index.cshtml" />
+    <Content Include="Views\PaymentCards\Create.cshtml" />
+    <Content Include="Views\PaymentCards\Delete.cshtml" />
+    <Content Include="Views\PaymentCards\Details.cshtml" />
+    <Content Include="Views\PaymentCards\Edit.cshtml" />
+    <Content Include="Views\PaymentCards\Index.cshtml" />
+    <Content Include="Views\Transactions\Create.cshtml" />
+    <Content Include="Views\Transactions\Delete.cshtml" />
+    <Content Include="Views\Transactions\Details.cshtml" />
+    <Content Include="Views\Transactions\Edit.cshtml" />
+    <Content Include="Views\Transactions\Index.cshtml" />
+    <Content Include="Views\Posts\Create.cshtml" />
+    <Content Include="Views\Posts\Delete.cshtml" />
+    <Content Include="Views\Posts\Details.cshtml" />
+    <Content Include="Views\Posts\Edit.cshtml" />
+    <Content Include="Views\Posts\Index.cshtml" />
+    <Content Include="style\fonts\ElegantIcons.eot" />
+    <Content Include="style\fonts\ElegantIcons.ttf" />
+    <Content Include="style\fonts\ElegantIcons.woff" />
+    <Content Include="style\fonts\fontawesome-webfont.eot" />
+    <Content Include="style\fonts\fontawesome-webfont.ttf" />
+    <Content Include="style\fonts\fontawesome-webfont.woff" />
+    <Content Include="style\fonts\fontawesome-webfont.woff2" />
+    <Content Include="style\fonts\FontAwesome.otf" />
+    <Content Include="style\fonts\glyphicons-halflings-regular.eot" />
+    <Content Include="style\fonts\glyphicons-halflings-regular.ttf" />
+    <Content Include="style\fonts\glyphicons-halflings-regular.woff" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-grid.css.map" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-grid.min.css.map" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-reboot.css.map" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap-reboot.min.css.map" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap.css.map" />
+    <Content Include="style\Extra\bootstrap\css\bootstrap.min.css.map" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.eot" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.ttf" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\fontawesome-webfont.woff2" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\fonts\FontAwesome.otf" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\animated.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\bordered-pulled.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\core.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\fixed-width.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\font-awesome.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\icons.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\larger.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\list.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\mixins.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\path.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\rotated-flipped.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\screen-reader.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\stacked.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\less\variables.less" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\font-awesome.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_animated.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_bordered-pulled.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_core.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_fixed-width.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_icons.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_larger.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_list.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_mixins.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_path.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_rotated-flipped.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_screen-reader.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_stacked.scss" />
+    <Content Include="style\Extra\fonts\font-awesome-4.7.0\scss\_variables.scss" />
+    <Content Include="style\Extra\fonts\iconic\fonts\Material-Design-Iconic-Font.eot" />
+    <Content Include="style\Extra\fonts\iconic\fonts\Material-Design-Iconic-Font.ttf" />
+    <Content Include="style\Extra\fonts\iconic\fonts\Material-Design-Iconic-Font.woff" />
+    <Content Include="style\Extra\fonts\iconic\fonts\Material-Design-Iconic-Font.woff2" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Black.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-BlackItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Bold.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-BoldItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-ExtraBold.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-ExtraBoldItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-ExtraLight.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-ExtraLightItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Italic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Light.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-LightItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Medium.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-MediumItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Regular.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-SemiBold.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-SemiBoldItalic.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-Thin.ttf" />
+    <Content Include="style\Extra\fonts\poppins\Poppins-ThinItalic.ttf" />
+    <Content Include="Views\Shop\BabiesShop.cshtml" />
+    <Content Include="Views\Shop\KidsShop.cshtml" />
+    <Content Include="Views\Shop\MaleShop.cshtml" />
+    <Content Include="Views\Shop\FemaleShop.cshtml" />
+    <Content Include="Views\Posts\MyPosts.cshtml" />
+    <Content Include="Views\Posts\AllPosts.cshtml" />
+    <Content Include="Views\Carts\Create.cshtml" />
+    <Content Include="Views\Carts\Delete.cshtml" />
+    <Content Include="Views\Carts\Details.cshtml" />
+    <Content Include="Views\Carts\Edit.cshtml" />
+    <Content Include="Views\Carts\Index.cshtml" />
+    <Content Include="Views\Carts\Add_To_Cart.cshtml" />
+    <Content Include="Views\MailBoxes\Replay.cshtml" />
+    <Content Include="Views\Home\Search.cshtml" />
+    <Content Include="Views\Searchs\index.cshtml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="App_Data\" />
+    <Folder Include="Uploads\Posts\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="packages.config" />
+    <None Include="Project_Readme.html" />
+    <Content Include="Scripts\jquery-1.10.2.min.map" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Migrations\202302051143491_RolesVeiwModel.resx">
+      <DependentUpon>202302051143491_RolesVeiwModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302051152595_RolesModel.resx">
+      <DependentUpon>202302051152595_RolesModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302070801332_VisitorModel.resx">
+      <DependentUpon>202302070801332_VisitorModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302071407114_CompanyModel.resx">
+      <DependentUpon>202302071407114_CompanyModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302071413069_CompanyModel1.resx">
+      <DependentUpon>202302071413069_CompanyModel1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302071811574_FashionestModel.resx">
+      <DependentUpon>202302071811574_FashionestModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302071817536_RefactorFashionest.resx">
+      <DependentUpon>202302071817536_RefactorFashionest.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302080856471_RefactorFashionest1.resx">
+      <DependentUpon>202302080856471_RefactorFashionest1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302081503569_TailorModel.resx">
+      <DependentUpon>202302081503569_TailorModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302081510187_RefactorTailorModel.resx">
+      <DependentUpon>202302081510187_RefactorTailorModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302082119170_SalesmanModel.resx">
+      <DependentUpon>202302082119170_SalesmanModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202302181716030_Mailbox.resx">
+      <DependentUpon>202302181716030_Mailbox.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011050028_addPaymentCardtoModels.resx">
+      <DependentUpon>202303011050028_addPaymentCardtoModels.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011051560_addPaymentCardtoModels1.resx">
+      <DependentUpon>202303011051560_addPaymentCardtoModels1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011125203_PaymentCardModel.resx">
+      <DependentUpon>202303011125203_PaymentCardModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011131451_EditPaymentCardModel.resx">
+      <DependentUpon>202303011131451_EditPaymentCardModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011137431_TransactionModel.resx">
+      <DependentUpon>202303011137431_TransactionModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011153120_TransactionModel1.resx">
+      <DependentUpon>202303011153120_TransactionModel1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303011155020_TransactionPaymentCard.resx">
+      <DependentUpon>202303011155020_TransactionPaymentCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303021901506_PostModel.resx">
+      <DependentUpon>202303021901506_PostModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303021907079_EditPostModel.resx">
+      <DependentUpon>202303021907079_EditPostModel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202303311909536_ShopDesignPost.resx">
+      <DependentUpon>202303311909536_ShopDesignPost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304031206498_AddLabletoPost.resx">
+      <DependentUpon>202304031206498_AddLabletoPost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304032042114_addOwnertoPost.resx">
+      <DependentUpon>202304032042114_addOwnertoPost.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041425196_editpaymentcardbalance.resx">
+      <DependentUpon>202304041425196_editpaymentcardbalance.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041428435_editpaymentcardbalance1.resx">
+      <DependentUpon>202304041428435_editpaymentcardbalance1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041433106_editpaymentcardbalance2.resx">
+      <DependentUpon>202304041433106_editpaymentcardbalance2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041505516_cartmodel.resx">
+      <DependentUpon>202304041505516_cartmodel.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041508030_cartmodel1.resx">
+      <DependentUpon>202304041508030_cartmodel1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Migrations\202304041510382_cartmodel2.resx">
+      <DependentUpon>202304041510382_cartmodel2.cs</DependentUpon>
+    </EmbeddedResource>
+  </ItemGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">10.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+  </PropertyGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" Condition="'$(VSToolsPath)' != ''" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v10.0\WebApplications\Microsoft.WebApplication.targets" Condition="false" />
+  <Target Name="MvcBuildViews" AfterTargets="AfterBuild" Condition="'$(MvcBuildViews)'=='true'">
+    <AspNetCompiler VirtualPath="temp" PhysicalPath="$(WebProjectOutputDir)" />
+  </Target>
+  <ProjectExtensions>
+    <VisualStudio>
+      <FlavorProperties GUID="{349c5851-65df-11da-9384-00065b846f21}">
+        <WebProjectProperties>
+          <UseIIS>True</UseIIS>
+          <AutoAssignPort>True</AutoAssignPort>
+          <DevelopmentServerPort>2283</DevelopmentServerPort>
+          <DevelopmentServerVPath>/</DevelopmentServerVPath>
+          <IISUrl>http://localhost:25996/</IISUrl>
+          <NTLMAuthentication>False</NTLMAuthentication>
+          <UseCustomServer>False</UseCustomServer>
+          <CustomServerUrl>
+          </CustomServerUrl>
+          <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+        </WebProjectProperties>
+      </FlavorProperties>
+    </VisualStudio>
+  </ProjectExtensions>
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.Net.Compilers.1.0.0\build\Microsoft.Net.Compilers.props'))" />
+    <Error Condition="!Exists('..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.1.0.0\build\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.props'))" />
+  </Target>
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it.
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target> -->
+</Project>

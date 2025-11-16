@@ -1,0 +1,201 @@
+﻿@using Microsoft.AspNet.Identity
+@using Fashion.Models
+@{
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    var Current_user = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+    var paymentcard = db.PaymentCards.Where(a => a.IDPaymentCard == UserID).SingleOrDefault();
+    var cart = db.Carts.Where(a => a.IDCart == UserID).SingleOrDefault();
+
+    List<MailBox> mails = new List<MailBox>();
+
+    if (Current_user == null) { Current_user = new ApplicationUser(); }
+    else { mails = db.MailBoxes.Where(a => a.DestinationID == Current_user.Id).ToList(); }
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Male-Fashion | Template</title>
+    @Styles.Render("~/style/css")
+</head>
+ 
+<body>
+    @*------------------------------------------------------*@
+    <!-- Header Section Begin -->
+    <header class="header">
+        <div class="header__top">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-5">
+                        <div class="header__top__left row">
+                            <p></p>
+                                                       
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div class="header__top__right">
+                            <div class="header__top__links">
+                                @Html.Partial("_LoginPartial")
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__logo">
+                        <a><img src="~/style/img/Fashion LOGO.png" alt=""></a>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-6">
+                    <nav class="header__menu mobile-menu">
+                        <ul>
+                            <li>@Html.ActionLink("Home", "Index", "Home")</li>
+                            @*......................................................*@
+                            @if (Current_user.UserRole == "Visitor")
+                            {
+                                <li>
+                                    <a>Shop</a>
+                                    <ul class="dropdown">
+                                        <li>@Html.ActionLink("Female Clothes", "FemaleShop", "Shop")</li>
+                                        <li>@Html.ActionLink("Male Clothes", "MaleShop", "Shop")</li>
+                                        <li>@Html.ActionLink("Kids Clothes", "KidsShop", "Shop")</li>
+                                        <li>@Html.ActionLink("Babies Clothes", "BabiesShop", "Shop")</li>
+                                    </ul>
+                                </li>
+                            }
+                            @*......................................................*@
+                            @if (Current_user.UserRole == "Clothes company")
+                            {
+                                <li>
+                                    <a>Products</a>
+                                    <ul class="dropdown">
+                                        <li>@Html.ActionLink("Create New", "Create", "Posts")</li>
+                                        <li>@Html.ActionLink("List My Posts", "MyPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("List All Posts", "AllPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("Manage posts", "index", "Posts")</li>
+                                    </ul>
+                                </li>
+                            }
+                            @*......................................................*@
+                            @if (Current_user.UserRole == "Fashion designer")
+                            {
+                                <li>
+                                    <a>Designs</a>
+                                    <ul class="dropdown">
+                                        <li>@Html.ActionLink("Create New", "Create", "Posts")</li>
+                                        <li>@Html.ActionLink("List My Posts", "MyPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("List All Posts", "AllPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("Manage posts", "index", "Posts")</li>
+                                    </ul>
+                                </li>
+                            }
+                            @*......................................................*@
+                            @if (Current_user.UserRole == "Tailor")
+                            {
+                                <li>
+                                    <a>Posts</a>
+                                    <ul class="dropdown">
+                                        <li>@Html.ActionLink("Create New", "Create", "Posts")</li>
+                                        <li>@Html.ActionLink("List My Posts", "MyPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("List All Posts", "AllPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("Manage posts", "index", "Posts")</li>
+                                    </ul>
+                                </li>
+                            }
+                            @*......................................................*@
+                            @if (Current_user.UserRole == "Sales representative")
+                            {
+                                <li>
+                                    <a>Posts</a>
+                                    <ul class="dropdown">
+                                        <li>@Html.ActionLink("Create New", "Create", "Posts")</li>
+                                        <li>@Html.ActionLink("List My Posts", "MyPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("List All Posts", "AllPosts", "Posts")</li>
+                                        <li>@Html.ActionLink("Manage posts", "index", "Posts")</li>
+                                    </ul>
+                                </li>
+                            }
+                            @*......................................................*@
+                            <li>@Html.ActionLink("About", "About", "Home")</li>
+                            <li>@Html.ActionLink("Contacts", "Contacts", "Home")</li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="col-lg-3 col-md-3">
+                    <div class="header__nav__option">
+                        <a class="search-switch" name="searchbar"><img src="/style/img/icon/search.png" alt=""></a>
+                        @*-------------------------------------------------------------*@
+                        <!-- Search Begin -->
+                        <div class="search-model">
+                            <div class="h-100 d-flex align-items-center justify-content-center">
+                                <div class="search-close-switch">+</div>
+                                <form class="search-model-form" method="GET">
+                                    <input type="text" name="Searchbar" id="search-input" placeholder="Search here.....">
+                                    <button type="button" onclick="Search();"> Find </button>
+                                </form>
+                            </div>
+                        </div>
+
+                        <script type="text/javascript">
+
+                            function Search() {
+                                var input = document.getElementById("search-input").value;
+                                window.location = "~/";
+                                window.location = "/Searchs/index/" + (input);
+                            }
+                        </script>
+                        @*-------------------------------------------------------------*@
+                        @{
+                            if (Current_user.Email != null)
+                            {
+                                double value = 0;
+                                var unit = "";
+                                <i class="fa fa-envelope"></i> <a href="~/Mailboxes" style="color:black"> @mails.Count </a>
+                                <i class="fa fa-cart-plus"></i> <a href="~/Carts" style="color:black"> @cart.CartPosts.Count </a>
+                                <a href="~/PaymentCards"><img src="~/style/img/icon/cart.png" alt=""></a>
+                                var balance = paymentcard.Balance;
+                                if (balance < 1000)
+                                {
+                                    value = balance;
+                                    unit = "";
+                                }
+                                if (balance >= 1000 && balance < 1000000)
+                                {
+                                    value = (balance / 1000);
+                                    unit = "K";
+                                }
+                                if (balance >= 1000000)
+                                {
+                                    value = (balance / 1000000);
+                                    unit = "M";
+                                }
+                                <div class="price"> @value @unit SP </div>
+                            }
+                        }
+                    </div>
+                </div>
+            </div>
+            <div class="canvas__open"><i class="fa fa-bars"></i></div>
+        </div>
+    </header>
+    <!-- Header Section End -->
+    @*---------------------------------------------------*@
+    <div class="container body-content">
+        @RenderBody()
+        <hr />
+        <footer>
+            <p>&copy; @DateTime.Now.Year - ASP.NET Application</p>
+        </footer>
+    </div>
+
+    @Scripts.Render("~/bundles/jquery")
+    @Scripts.Render("~/bundles/bootstrap")
+    @Scripts.Render("~/style/js")
+    @RenderSection("scripts", required: false)
+</body>
+</html>

@@ -1,0 +1,56 @@
+﻿@model Fashion.Models.IndexViewModel
+@using Microsoft.AspNet.Identity
+@using Fashion.Models
+
+@{
+    ViewBag.Title = "Manage";
+}
+
+@{
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    var account = db.Users.Where(a => a.Id == UserID).SingleOrDefault();
+}
+
+
+<h2>@ViewBag.Title.</h2>
+
+<p class="text-success">@ViewBag.StatusMessage</p>
+<div>
+    <h4>Change your account settings</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>Password:</dt>
+        <dd>
+            [
+            @if (Model.HasPassword)
+            {
+                @Html.ActionLink("Change your password", "ChangePassword")
+            }
+            else
+            {
+                @Html.ActionLink("Create", "SetPassword")
+            }
+            ]
+        </dd>
+        <dt>Manage profile</dt>
+        <dd>
+            @if (account.UserRole == "Visitor")
+            {<p>@Html.ActionLink("Manage profile", "ViewClientProfile", "Manage")</p>}
+
+            @if (account.UserRole == "Clothes company")
+            {<p>@Html.ActionLink("Manage profile", "Index", "Companies")</p>}
+
+            @if (account.UserRole == "Fashion designer")
+            {<p>@Html.ActionLink("Manage profile", "Index", "Fashionests")</p>}
+
+            @if (account.UserRole == "Tailor")
+            {<p>@Html.ActionLink("Manage profile", "Index", "Tailors")</p>}
+
+            @if (account.UserRole == "Sales representative")
+            {<p>@Html.ActionLink("Manage profile", "Index", "Salesmen")</p>}
+
+        </dd>
+
+    </dl>
+</div>

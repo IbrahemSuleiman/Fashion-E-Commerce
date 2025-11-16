@@ -1,0 +1,709 @@
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\ApplicationInsights.config
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\csc.exe
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\vbc.exe
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.dll.config
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.pdb
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Antlr3.Runtime.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Newtonsoft.Json.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Owin.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Helpers.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Mvc.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Optimization.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Razor.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\WebGrease.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Helpers.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Mvc.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Optimization.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Razor.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Newtonsoft.Json.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.dll
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.pdb
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.csprojAssemblyReference.cache
+F:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.csproj.CopyComplete
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\ApplicationInsights.config
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\csc.exe
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\vbc.exe
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.dll.config
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Fashion.pdb
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Antlr3.Runtime.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Newtonsoft.Json.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Owin.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Helpers.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Mvc.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Optimization.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Razor.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\WebGrease.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Helpers.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Mvc.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Optimization.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.Razor.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Newtonsoft.Json.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.csprojResolveAssemblyReference.cache
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.dll
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.pdb
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.csproj.GenerateResource.Cache
+L:\My Work 2022-2023\3 - Fashion E-Commerce Website\Software\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+C:\Users\ASUS\Fashion\Fashion\bin\ApplicationInsights.config
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\csc.exe
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\vbc.exe
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+C:\Users\ASUS\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\ASUS\Fashion\Fashion\bin\Fashion.dll.config
+C:\Users\ASUS\Fashion\Fashion\bin\Fashion.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Fashion.pdb
+C:\Users\ASUS\Fashion\Fashion\bin\Antlr3.Runtime.dll
+C:\Users\ASUS\Fashion\Fashion\bin\EntityFramework.dll
+C:\Users\ASUS\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Newtonsoft.Json.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Owin.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Helpers.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Mvc.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Optimization.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Razor.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.dll
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+C:\Users\ASUS\Fashion\Fashion\bin\WebGrease.dll
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Helpers.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Mvc.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Optimization.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.Razor.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+C:\Users\ASUS\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+C:\Users\ASUS\Fashion\Fashion\bin\Newtonsoft.Json.xml
+C:\Users\ASUS\Fashion\Fashion\bin\EntityFramework.xml
+C:\Users\ASUS\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\ASUS\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.csprojResolveAssemblyReference.cache
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.csproj.GenerateResource.Cache
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.dll
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.pdb
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.Migrations.VisitorModel.resources
+C:\Users\ASUS\Fashion\Fashion\obj\Debug\Fashion.Migrations.VisitorModel1.resources
+G:\Fashion\Fashion\bin\ApplicationInsights.config
+G:\Fashion\Fashion\bin\roslyn\csc.exe
+G:\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+G:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+G:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+G:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+G:\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+G:\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+G:\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+G:\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+G:\Fashion\Fashion\bin\roslyn\vbc.exe
+G:\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+G:\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+G:\Fashion\Fashion\bin\Fashion.dll.config
+G:\Fashion\Fashion\bin\Fashion.dll
+G:\Fashion\Fashion\bin\Fashion.pdb
+G:\Fashion\Fashion\bin\Antlr3.Runtime.dll
+G:\Fashion\Fashion\bin\EntityFramework.dll
+G:\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+G:\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+G:\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+G:\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+G:\Fashion\Fashion\bin\Newtonsoft.Json.dll
+G:\Fashion\Fashion\bin\Owin.dll
+G:\Fashion\Fashion\bin\PagedList.dll
+G:\Fashion\Fashion\bin\PagedList.Mvc.dll
+G:\Fashion\Fashion\bin\System.Web.Helpers.dll
+G:\Fashion\Fashion\bin\System.Web.Mvc.dll
+G:\Fashion\Fashion\bin\System.Web.Optimization.dll
+G:\Fashion\Fashion\bin\System.Web.Razor.dll
+G:\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+G:\Fashion\Fashion\bin\System.Web.WebPages.dll
+G:\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+G:\Fashion\Fashion\bin\WebGrease.dll
+G:\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+G:\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+G:\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+G:\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+G:\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+G:\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+G:\Fashion\Fashion\bin\PagedList.xml
+G:\Fashion\Fashion\bin\PagedList.Mvc.xml
+G:\Fashion\Fashion\bin\System.Web.Helpers.xml
+G:\Fashion\Fashion\bin\System.Web.Mvc.xml
+G:\Fashion\Fashion\bin\System.Web.Optimization.xml
+G:\Fashion\Fashion\bin\System.Web.Razor.xml
+G:\Fashion\Fashion\bin\System.Web.WebPages.xml
+G:\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+G:\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+G:\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+G:\Fashion\Fashion\bin\Newtonsoft.Json.xml
+G:\Fashion\Fashion\bin\EntityFramework.xml
+G:\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+G:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+G:\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.VisitorModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel1.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.FashionestModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest1.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TailorModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorTailorModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.SalesmanModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.Mailbox.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels1.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.csproj.GenerateResource.Cache
+G:\Fashion\Fashion\obj\Debug\Fashion.dll
+G:\Fashion\Fashion\obj\Debug\Fashion.pdb
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.PaymentCardModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.EditPaymentCardModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.csprojResolveAssemblyReference.cache
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel1.resources
+G:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionPaymentCard.resources
+F:\Fashion\Fashion\bin\ApplicationInsights.config
+F:\Fashion\Fashion\bin\roslyn\csc.exe
+F:\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+F:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+F:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+F:\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+F:\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+F:\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+F:\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+F:\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+F:\Fashion\Fashion\bin\roslyn\vbc.exe
+F:\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+F:\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+F:\Fashion\Fashion\bin\Fashion.dll.config
+F:\Fashion\Fashion\bin\Fashion.dll
+F:\Fashion\Fashion\bin\Fashion.pdb
+F:\Fashion\Fashion\bin\Antlr3.Runtime.dll
+F:\Fashion\Fashion\bin\EntityFramework.dll
+F:\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+F:\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+F:\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+F:\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+F:\Fashion\Fashion\bin\Newtonsoft.Json.dll
+F:\Fashion\Fashion\bin\Owin.dll
+F:\Fashion\Fashion\bin\PagedList.dll
+F:\Fashion\Fashion\bin\PagedList.Mvc.dll
+F:\Fashion\Fashion\bin\System.Web.Helpers.dll
+F:\Fashion\Fashion\bin\System.Web.Mvc.dll
+F:\Fashion\Fashion\bin\System.Web.Optimization.dll
+F:\Fashion\Fashion\bin\System.Web.Razor.dll
+F:\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+F:\Fashion\Fashion\bin\System.Web.WebPages.dll
+F:\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+F:\Fashion\Fashion\bin\WebGrease.dll
+F:\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+F:\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+F:\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+F:\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+F:\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+F:\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+F:\Fashion\Fashion\bin\PagedList.xml
+F:\Fashion\Fashion\bin\PagedList.Mvc.xml
+F:\Fashion\Fashion\bin\System.Web.Helpers.xml
+F:\Fashion\Fashion\bin\System.Web.Mvc.xml
+F:\Fashion\Fashion\bin\System.Web.Optimization.xml
+F:\Fashion\Fashion\bin\System.Web.Razor.xml
+F:\Fashion\Fashion\bin\System.Web.WebPages.xml
+F:\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+F:\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+F:\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+F:\Fashion\Fashion\bin\Newtonsoft.Json.xml
+F:\Fashion\Fashion\bin\EntityFramework.xml
+F:\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+F:\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+F:\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.VisitorModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel1.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.FashionestModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest1.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TailorModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorTailorModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.SalesmanModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.Mailbox.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels1.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.PaymentCardModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.EditPaymentCardModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel1.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionPaymentCard.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.PostModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.EditPostModel.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.ShopDesignPost.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.Migrations.AddLabletoPost.resources
+F:\Fashion\Fashion\obj\Debug\Fashion.csproj.GenerateResource.cache
+F:\Fashion\Fashion\obj\Debug\Fashion.csproj.CopyComplete
+F:\Fashion\Fashion\obj\Debug\Fashion.dll
+F:\Fashion\Fashion\obj\Debug\Fashion.pdb
+F:\Fashion\Fashion\obj\Debug\Fashion.csprojAssemblyReference.cache
+C:\Users\User\Desktop\Fashion\Fashion\bin\ApplicationInsights.config
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\csc.exe
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\Fashion\Fashion\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\Fashion\Fashion\bin\Fashion.dll.config
+C:\Users\User\Desktop\Fashion\Fashion\bin\Fashion.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Fashion.pdb
+C:\Users\User\Desktop\Fashion\Fashion\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\EntityFramework.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.Web.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.ApplicationInsights.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Owin.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\PagedList.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\WebGrease.dll
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.Web.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.ApplicationInsights.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\PagedList.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\Fashion\Fashion\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\EntityFramework.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\Fashion\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.VisitorModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.CompanyModel1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.FashionestModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.TailorModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.RefactorTailorModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.SalesmanModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.Mailbox.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.PaymentCardModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.EditPaymentCardModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionModel1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.TransactionPaymentCard.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.PostModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.EditPostModel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.ShopDesignPost.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.AddLabletoPost.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.addOwnertoPost.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance2.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.cartmodel.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.cartmodel1.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.Migrations.cartmodel2.resources
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.csproj.CopyComplete
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.dll
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.pdb
+C:\Users\User\Desktop\Fashion\Fashion\obj\Debug\Fashion.csprojAssemblyReference.cache
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\ApplicationInsights.config
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\csc.exe
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\vbc.exe
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\VBCSCompiler.exe
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Fashion.dll.config
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Fashion.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Fashion.pdb
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Antlr3.Runtime.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\EntityFramework.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\EntityFramework.SqlServer.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.Agent.Intercept.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.DependencyCollector.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.PerfCounterCollector.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.Web.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.WindowsServer.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.ApplicationInsights.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.Core.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.Owin.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Host.SystemWeb.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Cookies.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Facebook.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Google.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.OAuth.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Twitter.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Newtonsoft.Json.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Owin.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\PagedList.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\PagedList.Mvc.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Helpers.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Mvc.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Optimization.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Razor.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.Deployment.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.Razor.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\WebGrease.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.DependencyCollector.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.ServerTelemetryChannel.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.Web.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AI.WindowsServer.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.ApplicationInsights.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\PagedList.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\PagedList.Mvc.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Helpers.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Mvc.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Optimization.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.Razor.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.Deployment.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\System.Web.WebPages.Razor.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Antlr3.Runtime.pdb
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Newtonsoft.Json.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\EntityFramework.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\EntityFramework.SqlServer.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.Core.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.Owin.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.AspNet.Identity.EntityFramework.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Host.SystemWeb.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Facebook.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Cookies.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.OAuth.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Google.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.Twitter.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\bin\Microsoft.Owin.Security.MicrosoftAccount.xml
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.RolesVeiwModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.RolesModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.VisitorModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.CompanyModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.CompanyModel1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.FashionestModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.RefactorFashionest1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.TailorModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.RefactorTailorModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.SalesmanModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.Mailbox.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.addPaymentCardtoModels1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.PaymentCardModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.EditPaymentCardModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.TransactionModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.TransactionModel1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.TransactionPaymentCard.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.PostModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.EditPostModel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.ShopDesignPost.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.AddLabletoPost.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.addOwnertoPost.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.editpaymentcardbalance2.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.cartmodel.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.cartmodel1.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.Migrations.cartmodel2.resources
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.csproj.GenerateResource.cache
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.csproj.CopyComplete
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.dll
+C:\Users\User\Desktop\PortfolioData\3 Fashion E-Commerce Website\Fashion Semi-Final\Fashion\obj\Debug\Fashion.pdb

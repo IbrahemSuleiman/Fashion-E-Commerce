@@ -1,0 +1,84 @@
+﻿@model IEnumerable<Fashion.Models.Cart>
+@using Microsoft.AspNet.Identity;
+@using Fashion.Models;
+
+@{
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    var cart = db.Carts.Where(a => a.IDCart == UserID).SingleOrDefault();
+    var totalPrice = 0;
+}
+
+@{
+    if (ViewBag.message != null)
+    {
+        <h4 style="color:red">@ViewBag.message</h4>
+    }
+}
+
+<table class="table">
+    <tr>
+        <th>
+            Title
+        </th>
+        <th>
+            Price
+        </th>
+        <th>
+            Category
+        </th>
+        <th>
+            Note
+        </th>
+        <th>
+            image
+        </th>
+        <th></th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+
+        foreach (var subitem in item.CartPosts)
+        {
+            totalPrice = totalPrice + subitem.Price;
+            <tr>
+                <td>
+                    @Html.DisplayFor(modelitem => subitem.Title)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelitem => subitem.Price)
+                </td>
+                <td>
+                    @Html.DisplayFor(modelitem => subitem.Category)
+                </td>
+                <td>
+                    Notes
+                    @Html.DisplayFor(modelitem => subitem.Notes)
+                </td>
+                <td>
+                    @if (subitem.imagePath == null)
+                    {
+                        <img src="~/uploads/Posts/CompanyLogo.jpg" class="thumbnail"
+                             style="width:248px; height:248px;" />
+                    }
+                    else
+                    {
+                        <img src="~/uploads/Posts/@subitem.imagePath" class="thumbnail"
+                             style="width:248px; height:248px;" />
+                    }
+                </td>
+                <td>
+                    @Html.ActionLink("Remove from cart", "Remove_From_Cart", new { postid = subitem.id })
+                </td>
+            </tr>
+        }
+
+    }
+</table>
+<h3> Total cart price is: @totalPrice</h3>
+<td>
+    <h4 class="btn btn-default">@Html.ActionLink("Purchase the cart", "Purchase", new { cartid = cart.IDCart }) </h4>
+    
+</td>
+

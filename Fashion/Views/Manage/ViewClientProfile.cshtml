@@ -1,0 +1,147 @@
+﻿@model  Fashion.Models.Visitor
+@using Microsoft.AspNet.Identity
+@using Fashion.Models
+@{
+    ViewBag.Title = "ViewProfile";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+@{
+    var db = new ApplicationDbContext();
+    var UserID = User.Identity.GetUserId();
+    var Current_user = db.Visitors.Where(a => a.IDUser == UserID).SingleOrDefault();
+    if (Current_user == null) { Current_user = new Visitor(); }
+}
+
+@if (Current_user.userRole == "Visitor")
+{
+    <div class="content-wrapper">
+        <!-- Main content -->
+
+        <section class="content">
+            <div class="box box-primary">
+                <div class="P_20">
+                    <h2>Profile</h2>
+                </div>
+                <div class="P_20">
+                    <p>@Html.ActionLink("Edit profile", "EditClientProfile", "Manage")</p>
+                </div>
+                <div>
+                    <div class="row">
+                        @*//-------------------------------------------------*@
+                        <div class="col-md-7">
+                            <h2 class="P_20">Info</h2>
+
+                            <dl class="dl-horizontal">
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.firstName)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.firstName)
+                                </dd>
+
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.lastName)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.lastName)
+                                </dd>
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.Email)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.Email)
+                                </dd>
+
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.address)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.address)
+                                </dd>
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.phoneNumber)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.phoneNumber)
+                                </dd>
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.NationalId)
+                                </dt>
+
+                                <dd>
+                                    @Html.DisplayFor(model => model.NationalId)
+                                </dd>
+
+                                <dt>
+                                    @Html.DisplayNameFor(model => model.DOB)
+                                </dt>
+
+                                <dd>
+                                    @{var dob = Model.DOB.ToShortDateString();}
+                                    @dob
+                                </dd>
+                            </dl>
+
+                            <div>
+                                <dl class="dl-horizontal">
+                                    <dt>
+                                        @Html.DisplayNameFor(model => model.userRole)
+                                    </dt>
+
+                                    <dd>
+                                        @Current_user.userRole
+                                    </dd>
+                                </dl>
+                            </div>
+                        </div>
+                        @*------------------------------------------------------------------*@
+                        <div class="col-md-4">
+                            <dl class="dl-horizontal">
+                                <h2> </h2>
+                                <dd>
+                                    @if(Current_user.imagePath == null)
+                                    {
+                                    <img src="~/uploads/Accounts/UserLogo.png" class="thumbnail"
+                                         style="width:248px; height:248px;" />
+                                    }
+                                    else
+                                    {
+                                    <img src="~/uploads/Accounts/@Current_user.imagePath" class="thumbnail"
+                                         style="width:248px; height:248px;" />
+                                    }
+
+                                </dd>
+                            </dl>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- /.row -->
+        </section>
+        <!-- /.content -->
+    </div>
+}
+else
+{
+    <div class="content-wrapper">
+        <section class="content">
+            <div class="box box-primary">
+                <div class="P_20">
+                    <h2>Profile</h2>
+                </div>
+                <div class="P_20">
+                    <h4>This option is only for Clients</h4>
+                </div>
+            </div>
+
+            <!-- /.row -->
+        </section>
+    </div>
+    <!-- /.content -->
+}

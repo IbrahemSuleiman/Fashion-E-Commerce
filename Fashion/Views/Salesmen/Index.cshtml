@@ -1,0 +1,112 @@
+﻿@model Fashion.Models.Salesman
+@using Microsoft.AspNet.Identity
+@using Fashion.Models
+
+@{
+    ViewBag.Title = "Index";
+}
+@{
+
+}
+<h2>@Model.userRole</h2>
+
+ 
+<table class="table">
+    <tr>
+
+        <th>
+            @Html.DisplayNameFor(model => model.firstName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.lastName)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.gender)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.DOB)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.address)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.phoneNumber)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.NationalId)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.WorkLocation)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Blog)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Email)
+        </th>
+         <th>
+            image
+        </th>
+        <th></th>
+    </tr>
+
+
+        <tr>
+
+
+            <td>
+                @Html.DisplayFor(item => item.firstName)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.lastName)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.gender)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.DOB)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.address)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.phoneNumber)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.NationalId)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.WorkLocation)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.Blog)
+            </td>
+            <td>
+                @Html.DisplayFor(item => item.Email)
+            </td>
+ 
+            <td>
+                @if (Model.imagePath == null)
+                {
+                    <img src="~/uploads/Accounts/SalesmanLogo.jpg" class="thumbnail"
+                         style="width:48px; height:48px;" />
+                }
+                else
+                {
+                    <img src="~/uploads/Accounts/@Model.imagePath" class="thumbnail"
+                         style="width:48px; height:48px;" />
+                }
+            </td>
+        </tr>
+        <td>
+            <div class="row">
+                <div class="col-md-6">
+                    @Html.ActionLink("Edit", "Edit", new { id = Model.id })
+                </div>
+                <div class="col-md-6">
+                    @Html.ActionLink("Details", "Details", new { id = Model.id })
+                </div>
+            </div>
+        </td>
+
+</table>

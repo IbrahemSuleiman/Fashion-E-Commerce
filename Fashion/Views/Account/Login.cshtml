@@ -1,0 +1,118 @@
+﻿@using Fashion.Models
+@model LoginViewModel
+@{
+    ViewBag.Title = "Log in";
+}
+    <html lang="en">
+    <head>
+        <title>Login V2</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <!--===============================================================================================-->
+        <link rel="icon" type="image/png" href="~/style/img/favicon.ico" />
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/bootstrap/css/bootstrap.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/fonts/font-awesome-4.7.0/css/font-awesome.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/fonts/iconic/css/material-design-iconic-font.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/animate/animate.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/css-hamburgers/hamburgers.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/animsition/css/animsition.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/select2/select2.min.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/daterangepicker/daterangepicker.css">
+        <!--===============================================================================================-->
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/css/util.css">
+        <link rel="stylesheet" type="text/css" href="~/style/Extra/css/main.css">
+
+        <!--===============================================================================================-->
+    </head>
+    <body>
+        @using (Html.BeginForm("Login", "Account", new { ReturnUrl = ViewBag.ReturnUrl }, FormMethod.Post, new { @class = "form-horizontal", role = "form" }))
+
+        {
+            @Html.AntiForgeryToken()
+            <div class="limiter">
+                <div class="container-login100">
+                    <div class="wrap-login100">
+                        <form class="login100-form validate-form">
+                            <span class="login100-form-title p-b-26">
+                                Welcome
+                            </span>
+ 
+                            <div class="wrap-input100 validate-input" data-validate="Valid email is: a@b.c">
+                                <input class="input100" type="text" name="username">
+                                <span class="focus-input100" data-placeholder="Username"></span>
+                            </div>
+
+                            <div class="wrap-input100 validate-input" data-validate="Enter password">
+                                <span class="btn-show-pass">
+                                    <i class="zmdi zmdi-eye"></i>
+                                </span>
+                                <input class="input100" type="password" name="password">
+                                <span class="focus-input100" data-placeholder="Password"></span>
+                            </div>
+
+                            @*<div class="form-group">
+                                <div class="col-md-offset-2 col-md-10">
+                                    <input type="submit" value="Log in" class="btn btn-default" />
+                                </div>
+                            </div>*@
+                            <div class="container-login100-form-btn">
+                                <div class="wrap-login100-form-btn">
+                                    <div class="login100-form-bgbtn"></div>
+                                    <button input type="submit" class="login100-form-btn">
+                                        Login
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <div class="col-md-offset-2 col-md-10">
+                                    <div class="checkbox" style="padding-top:40px">
+                                        @Html.CheckBoxFor(m => m.RememberMe)
+                                        @Html.LabelFor(m => m.RememberMe)
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center p-t-115">
+                                <span class="txt1">
+                                    Don’t have an account?
+                                </span>
+
+                                <a class="txt2" href="Register">
+                                    Sign Up
+                                </a>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="dropDownSelect1"></div>
+        }
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/jquery/jquery-3.2.1.min.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/animsition/js/animsition.min.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/bootstrap/js/popper.js"></script>
+        <script src="~/style/Extra/bootstrap/js/bootstrap.min.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/select2/select2.min.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/daterangepicker/moment.min.js"></script>
+        <script src="~/style/Extra/daterangepicker/daterangepicker.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/countdowntime/countdowntime.js"></script>
+        <!--===============================================================================================-->
+        <script src="~/style/Extra/js/main.js"></script>
+    </body>
+       
+</html>

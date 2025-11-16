@@ -1,0 +1,81 @@
+﻿@model Fashion.Models.Company
+@using Microsoft.AspNet.Identity
+@using Fashion.Models
+
+@{
+    ViewBag.Title = "Index";
+}
+
+<h2>Company</h2>
+
+<table class="table">
+    <tr>
+        <th>
+            @Html.DisplayNameFor(model => model.Name)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Location)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Fax)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Phone)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.Logo)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.About)
+        </th>
+        <th>
+            @Html.DisplayNameFor(model => model.RegistrationDate)
+        </th>
+        <th></th>
+    </tr>
+
+    <tr>
+        <td>
+            @Html.DisplayFor(item => item.Name)
+        </td>
+        <td>
+            @Html.DisplayFor(item => item.Location)
+        </td>
+        <td>
+            @Html.DisplayFor(item => item.Fax)
+        </td>
+        <td>
+            @Html.DisplayFor(item => item.Phone)
+        </td>
+        <td>
+            @if (Model.Logo == null)
+            {
+                <img src="~/uploads/Accounts/CompanyLogo.jpg" class="thumbnail"
+                        style="width:48px; height:48px;" />
+            }
+            else
+            {
+                <img src="~/uploads/Accounts/@Model.Logo" class="thumbnail"
+                        style="width:48px; height:48px;" />
+            }
+        </td>
+        <td>
+            @Html.DisplayFor(item => item.About)
+        </td>
+        <td>
+            @Html.DisplayFor(item => item.RegistrationDate)
+        </td>
+ 
+    </tr>
+    <td>
+        <div class="row">
+            <div class="col-md-6"  >
+                @Html.ActionLink("Edit", "Edit", new { id = Model.Id })
+            </div>
+            <div class="col-md-6">
+                @Html.ActionLink("Details", "Details", new { id = Model.Id })
+            </div>
+        </div>
+    </td>
+ 
+</table>
